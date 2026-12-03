@@ -187,15 +187,19 @@ test("deti-plugin.json manifest, icon, guides (<=40 lines), and docs satisfy Det
     type: string;
     command: string;
     args: string[];
+    source?: { setup?: string[][] };
   };
   assert.equal(transport.type, "stdio");
   assert.equal(transport.command, "node");
-  assert.ok(
-    transport.args.length === 1 && transport.args[0]?.replace(/\\/g, "/").endsWith("dist/index.js"),
-    `Expected transport.args[0] to end with dist/index.js, got ${JSON.stringify(transport.args)}`,
-  );
+  assert.deepEqual(transport.args, ["dist/index.js"]);
+  assert.ok(Array.isArray(transport.source?.setup) && transport.source.setup.length > 0);
+  assert.equal(manifest.tools, undefined);
+  assert.equal(manifest.skill, "SKILL.md");
 
   assert.ok(existsSync(path.resolve(String(manifest.icon))), "Icon must exist");
+  assert.ok(existsSync(path.resolve("SKILL.md")), "SKILL.md must exist");
+  assert.ok(existsSync(path.resolve("SKILL.vi.md")), "SKILL.vi.md must exist");
+  assert.ok(existsSync(path.resolve("CHANGELOG.md")), "CHANGELOG.md must exist");
   assert.ok(existsSync(path.resolve("README.md")), "README.md must exist");
   assert.ok(existsSync(path.resolve("LICENSE")), "LICENSE must exist");
 

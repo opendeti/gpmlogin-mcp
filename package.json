@@ -1,6 +1,6 @@
 {
   "name": "@deti/gpmlogin-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Deti plugin and stdio MCP server bridging GPMLogin Global v5.1+ native Streamable HTTP MCP API for antidetect browser profile, group, proxy, extension, and concurrent CDP session management.",
   "type": "module",
   "main": "dist/index.js",
@@ -15,6 +15,9 @@
     "dist",
     "icons",
     "guides",
+    "SKILL.md",
+    "SKILL.vi.md",
+    "CHANGELOG.md",
     "README.md",
     "CLAUDE.md",
     "AGENTS.md",

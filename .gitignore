@@ -5,3 +5,9 @@ dist/
 .env*
 *.pem
 *.key
+accounts*.json
+instances*.json
+profiles/
+browser-sessions/
+.muse-profile/
+*.har

@@ -1,7 +1,7 @@
 {
   "id": "gpmlogin",
   "server": "deti/gpmlogin-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "title": {
     "vi": "GPMLogin",
     "en": "GPMLogin"
@@ -10,51 +10,28 @@
     "vi": "Quản lý profile trình duyệt antidetect, nhóm, proxy, extension và khởi chạy phiên CDP song song qua API MCP gốc của GPMLogin (v5.1+).",
     "en": "Manage GPMLogin antidetect browser profiles, groups, proxies, extensions, and concurrent CDP sessions via GPMLogin's native MCP API (v5.1+)."
   },
-  "icon": "icons/gpmlogin.svg",
   "category": "ops",
   "licence": "MIT",
-  "transport": {
-    "type": "stdio",
-    "command": "node",
-    "args": ["h:/Deti-Ecosystem/deti-plugins-mcp/gpmlogin-mcp/dist/index.js"]
-  },
   "auth": {
     "type": "none"
   },
+  "icon": "icons/gpmlogin.svg",
   "connections": {
     "shared": true,
     "personal": true
   },
-  "tools": {
-    "default": "ask",
-    "allow": [
-      "gpm_doctor",
-      "gpm_list_instances",
-      "gpm_list_profiles",
-      "gpm_get_profile",
-      "gpm_list_browser_versions",
-      "gpm_list_groups",
-      "gpm_get_group",
-      "gpm_list_proxies",
-      "gpm_get_proxy",
-      "gpm_list_extensions",
-      "gpm_list_running_profiles",
-      "gpm_list_upstream_tools",
-      "gpm_start_profile",
-      "gpm_stop_profile",
-      "gpm_start_profiles_batch",
-      "gpm_stop_profiles_batch"
-    ],
-    "askAdmin": [
-      "gpm_instance_save",
-      "gpm_instance_remove",
-      "gpm_set_default_instance",
-      "gpm_delete_profile",
-      "gpm_delete_group",
-      "gpm_delete_proxy"
-    ],
-    "off": []
+  "transport": {
+    "type": "stdio",
+    "command": "node",
+    "args": ["dist/index.js"],
+    "source": {
+      "setup": [
+        ["npm", "ci"],
+        ["npm", "run", "build"]
+      ]
+    }
   },
+  "skill": "SKILL.md",
   "guide": "guides/gpmlogin",
   "minDeti": "1.30.0"
 }

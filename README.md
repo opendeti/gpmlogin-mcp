@@ -2,6 +2,9 @@
 
 Plugin MCP chuẩn **kho plugin Deti** (transport `stdio`, khai báo tại [`deti-plugin.json`](deti-plugin.json)) kết nối trực tiếp tới **API MCP gốc (Streamable HTTP, MCP 2025-03-26)** của **GPMLogin Global phiên bản mới (v5.1+)**.
 
+- Hướng dẫn cho AI Agent: [`SKILL.md`](SKILL.md) (English) · [`SKILL.vi.md`](SKILL.vi.md) (Tiếng Việt)
+- Lịch sử thay đổi: [`CHANGELOG.md`](CHANGELOG.md)
+
 ## Tính năng chính
 
 - **Bọc trọn bộ 20 công cụ MCP gốc của GPMLogin v5.1+:** quản lý profile (liệt kê, xem fingerprint, tạo, cập nhật, xoá mềm/cứng, khởi chạy, đóng, tra phiên bản Chromium/Firefox), nhóm (`group`), proxy (`proxy`), và extension (`extension`).
@@ -16,7 +19,8 @@ Plugin MCP chuẩn **kho plugin Deti** (transport `stdio`, khai báo tại [`det
 
 ```bash
 cd gpmlogin-mcp
-npm install
+npm ci
+npm run build
 npm run check
 ```
 
