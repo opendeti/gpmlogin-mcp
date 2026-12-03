@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="GPMLogin">
+  <defs>
+    <linearGradient id="gpmBg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B8BF5"/>
+      <stop offset="52%" stop-color="#1E56F0"/>
+      <stop offset="100%" stop-color="#2D28E6"/>
+    </linearGradient>
+    <linearGradient id="gpmHat" x1="20" y1="8" x2="44" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF4FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#gpmBg)"/>
+  <!-- Fedora crown -->
+  <path d="M20.5 21.5L23.2 11.8C23.7 10.1 25.5 9.2 27.1 9.9L30.8 11.4C31.6 11.7 32.4 11.7 33.2 11.4L36.9 9.9C38.5 9.2 40.3 10.1 40.8 11.8L43.5 21.5H20.5Z" fill="url(#gpmHat)"/>
+  <!-- Hat band -->
+  <path d="M21.2 18.8H42.8L43.5 21.6H20.5L21.2 18.8Z" fill="#0B227A"/>
+  <!-- Fedora brim -->
+  <rect x="12.5" y="21.2" width="39" height="4.4" rx="2.2" fill="#FFFFFF"/>
+  <!-- Face silhouette -->
+  <path d="M19.5 28.2C19.5 27.1 20.4 26.5 21.4 26.5H42.6C43.6 26.5 44.5 27.1 44.5 28.2C44.5 34.8 39.8 41.2 32 42.4C24.2 41.2 19.5 34.8 19.5 28.2Z" fill="#FFFFFF"/>
+  <!-- Incognito sunglasses -->
+  <rect x="20.4" y="27.2" width="10.2" height="7.2" rx="3.4" fill="#091D6B"/>
+  <rect x="33.4" y="27.2" width="10.2" height="7.2" rx="3.4" fill="#091D6B"/>
+  <rect x="29.6" y="28.7" width="4.8" height="2.4" rx="1" fill="#091D6B"/>
+  <path d="M22.8 29.6H27.4" stroke="#60A5FA" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M35.8 29.6H40.4" stroke="#60A5FA" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Trench coat upturned collar & shoulders -->
+  <path d="M12.5 53.5C12.8 47.4 16.4 43.2 21.5 41.5L17.2 36.6C16.6 35.9 17.3 34.8 18.2 35.2L26.2 39.6L32 47.6L37.8 39.6L45.8 35.2C46.7 34.8 47.4 35.9 46.8 36.6L42.5 41.5C47.6 43.2 51.2 47.4 51.5 53.5C51.6 54.6 50.7 55.5 49.6 55.5H14.4C13.3 55.5 12.4 54.6 12.5 53.5Z" fill="#FFFFFF"/>
+  <!-- Collar shadow & necktie -->
+  <path d="M24.2 41.2L32 48.2L39.8 41.2L32 44.2L24.2 41.2Z" fill="#091D6B"/>
+  <path d="M30.4 49.2H33.6L34.3 55.5H29.7L30.4 49.2Z" fill="#0B227A"/>
+</svg>

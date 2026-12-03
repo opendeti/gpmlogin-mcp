@@ -1,0 +1,10 @@
+export const DEFAULT_GPMLOGIN_MCP_URL = "http://127.0.0.1:9495/mcp";
+export const DEFAULT_INSTANCE_ID = "default";
+export const DEFAULT_REQUEST_TIMEOUT_MS = 25_000;
+export const DEFAULT_START_TIMEOUT_MS = 60_000;
+export const DEFAULT_BATCH_CONCURRENCY = 4;
+export const MAX_BATCH_CONCURRENCY = 16;
+export const MAX_BATCH_PROFILES = 50;
+export const STORE_LOCK_TIMEOUT_MS = 10_000;
+export const STALE_LOCK_GRACE_MS = 30_000;
+export const INSTANCE_ID_PATTERN = /^[a-zA-Z0-9][a-zA-Z0-9._-]{0,47}$/;
